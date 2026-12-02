@@ -8,10 +8,10 @@ window.LETTER = {
   // The letter text, exactly as you say it in the recording.
   // Use \n for a new line and \n\n for a new paragraph.
   text:
-    "[Your letter starts here: the very first thing you say in your voice recording.]\n\n" +
-    "[Each word appears on the page the moment you say it, so she reads along while she listens.]\n\n" +
-    "[Write as much as you like. The letter grows with your words.]\n\n" +
-    "[Your closing lines go here, just before the signature.]",
+    "Моя прицесса\n\n" +
+    "[Каждое слово появляется на странице в момент, когда ты его произносишь, и она читает, пока слушает.]\n\n" +
+    "[Пиши сколько захочешь. Письмо растёт вместе с твоими словами.]\n\n" +
+    "[Здесь последние строки, прямо перед подписью.]",
 
   // Word-by-word timings (seconds), made with the sync tool: open index.html?sync
   // Leave as null and the typing simply follows the recording evenly from start to end.

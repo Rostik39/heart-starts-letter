@@ -73,12 +73,12 @@
   function setUI() {
     const p = playing();
     playBtn.classList.toggle("is-playing", p);
-    playBtn.setAttribute("aria-label", p ? "Pause the letter" : "Play the letter");
+    playBtn.setAttribute("aria-label", p ? "Поставить письмо на паузу" : "Включить письмо");
     const t = now();
-    if (p) statusEl.textContent = "Listening…";
-    else if (t >= duration() - 0.05) statusEl.textContent = "Play it again, whenever you miss me";
-    else if (t > 0) statusEl.textContent = "Paused. Press play to keep listening";
-    else statusEl.textContent = "Press play, and listen while I write to you";
+    if (p) statusEl.textContent = "Слушаем…";
+    else if (t >= duration() - 0.05) statusEl.textContent = "Включи ещё раз, когда соскучишься";
+    else if (t > 0) statusEl.textContent = "Пауза. Нажми play, чтобы слушать дальше";
+    else statusEl.textContent = "Нажми на play и слушай, пока я пишу тебе";
   }
 
   function loop(ts) {
@@ -158,7 +158,7 @@
     let marks = [];
     const show = () => {
       const next = words[marks.length];
-      info.textContent = marks.length + " / " + words.length + " words" + (next ? '. Next: "' + TEXT.slice(next.start, next.end) + '"' : ". Done!");
+      info.textContent = marks.length + " / " + words.length + " слов" + (next ? '. Дальше: «' + TEXT.slice(next.start, next.end) + '»' : ". Готово!");
       out.value = "timings: " + JSON.stringify(marks.map((t) => Math.round(t * 100) / 100)) + ",";
     };
     const mark = () => {
@@ -167,11 +167,11 @@
       show();
       if (marks.length >= words.length) {
         tap.disabled = true;
-        info.textContent += " Copy the line below into letter.js (replace timings: null), then reload without ?sync.";
+        info.textContent += " Скопируй строку ниже в letter.js (вместо timings: null) и перезагрузи страницу без ?sync.";
       }
     };
     startBtn.addEventListener("click", () => {
-      if (!useAudio) { info.textContent = "Add your recording first (audio/voice.mp3), then reload."; return; }
+      if (!useAudio) { info.textContent = "Сначала добавь запись (audio/voice.mp3) и перезагрузи страницу."; return; }
       marks = []; timings = null; tap.disabled = false; show();
       audio.currentTime = 0; audio.play();
       tap.focus();
