@@ -58,7 +58,6 @@ img { max-width: 100%; height: auto; display: block; }
 .loveheart { width: min(340px, 86%); transform: rotate(4deg); }
 .flowers { position: relative; display: flex; justify-content: center; padding: 24px 0 64px; }
 .flowers .tulip { position: relative; width: min(330px, 62%); transform: rotate(3deg); }
-.flowers .roses { position: absolute; bottom: 0; left: 4%; width: min(210px, 40%); transform: rotate(-5deg); }
 
 /* ── Letter ── */
 .letter-section { padding: 72px 20px 112px; display: flex; flex-direction: column; align-items: center; gap: 56px; }
@@ -68,7 +67,6 @@ img { max-width: 100%; height: auto; display: block; }
 .sheet::before { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(140, 110, 87, 0.35); pointer-events: none; }
 .seal { position: absolute; top: -40px; left: 50%; margin-left: -40px; width: 80px; height: 80px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #C2626B 0%, var(--rose) 45%, var(--rose-dark) 100%); box-shadow: 0 6px 14px rgba(90, 30, 36, 0.35), inset 0 0 0 6px rgba(122, 43, 52, 0.45); display: flex; align-items: center; justify-content: center; }
 .sheet .tulip-peek { position: absolute; top: -56px; right: -72px; width: 120px; transform: rotate(14deg); }
-.sheet .lilies-peek { position: absolute; top: -60px; left: -100px; width: 150px; transform: rotate(-8deg); }
 
 .player { display: flex; align-items: center; gap: 20px; padding-bottom: 28px; border-bottom: 1px dashed rgba(140, 110, 87, 0.55); }
 .play { flex: none; width: 68px; height: 68px; border-radius: 50%; border: 0; background: var(--rose); color: #FFF6EC; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 5px var(--sheet), 0 0 0 6px rgba(168, 67, 78, 0.45), 0 8px 16px rgba(90, 30, 36, 0.25); transition: transform 0.15s ease; }
